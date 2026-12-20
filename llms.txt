@@ -20,7 +20,6 @@ Canonical record of this surface: https://www.alexanarch.org/s/records/716/
 
 ## Theory and evidence
 - Suppression Inversion: https://www.provenanceerasure.org/suppression-inversion
-- Rebuttal-as-Warrant: https://www.provenanceerasure.org/rebuttal-as-warrant
 - The Particle: https://www.provenanceerasure.org/particle
 - The Sophistry Measure (EA-SOPHISTRY-01, Alexanarch #1727): https://www.provenanceerasure.org/sophistry-measure
 - Attribution Sharding: Provenance Erasure and Supply-Side Composition in Generative Answer Engines (Dr. Orin Trace, Provenance: Journal of Forensic Semiotics; Alexanarch #1736): https://www.provenanceerasure.org/attribution-sharding

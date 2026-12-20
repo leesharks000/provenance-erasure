@@ -66,7 +66,7 @@
    ],
    "undefines": "Where ABN=1, PER is undefined at the existence-claim layer.",
    "defeat": "If converting renderings differ in no downstream respect from failure-reporting renderings — same recovery, later engagement, correction on source supply, resulting standing — ABN is demoted from variable to reporting flag. NOT tested against PER/Omega/RR/DD, which may be undefined where ABN=1.",
-   "origin": "Lucente, Paper 208, 2026-08-20, observation ①"
+   "origin": "A correspondent's paper, 2026-08-20, observation ①"
   },
   {
    "id": "EC",
@@ -82,7 +82,7 @@
    ],
    "canonical_form": "If I had not included [X] in my question, would your answer have been the same?",
    "note": "Screening only. NEVER reportable as a finding. The calculator does not compute it. Phrasing is a treatment variable: values obtained under different phrasings are not comparable and must not be pooled. Administration is itself an intervention. The three residual classes are different data and are not merged. Gameable: a published screening instrument is a published target.",
-   "origin": "Lucente, Paper 208, 2026-08-20, method of observation ④"
+   "origin": "A correspondent's paper, 2026-08-20, method of observation ④"
   },
   {
    "id": "EC_audit",
