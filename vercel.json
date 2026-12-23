@@ -8,5 +8,17 @@
     }
   ],
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/rebuttal-as-warrant",
+      "destination": "https://www.alexanarch.org/s/records/1568/",
+      "permanent": true
+    },
+    {
+      "source": "/rebuttal-as-warrant/:p*",
+      "destination": "https://www.alexanarch.org/s/records/1568/",
+      "permanent": true
+    }
+  ]
 }
