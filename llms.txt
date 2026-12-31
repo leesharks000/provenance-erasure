@@ -55,3 +55,6 @@ The resources that carry, record and test provenance, each formalized as an enti
 - VroniPlag Wiki (documentation wiki; Authorship and reuse; records/tests): https://www.provenanceerasure.org/aggregators/vroniplag-wiki
 - WikiWho (algorithm and API; Authorship and reuse; records/tests): https://www.provenanceerasure.org/aggregators/wikiwho
 <!-- PROVENANCE-AGGREGATOR-END -->
+
+## The framework hologram
+https://www.provenanceerasure.org/framework  Provenance Erasure — The Framework Hologram (EA-HK-PROVENANCE-01 v1.0), Lee Sharks: the framework map rendered; the phrase is not the framework. Canonical https://www.alexanarch.org/s/records/1892/
