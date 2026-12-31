@@ -19,7 +19,7 @@
   "https://www.alexanarch.org/s/records/1530/",
   "https://www.alexanarch.org/s/records/1527/"
  ],
- "_recovery": "Deposited to Zenodo and removed when the account was terminated on 2026-06-19. Recovered from the Crimson Hexagonal Archive, where five versions survive with full bodies. Zenodo deleted a DOI, not the instrument.",
+ "_recovery": "Versions v2, v3.0 and v3.1 were deposited to Zenodo and removed when the account was terminated on 2026-06-19; v3.2 was deposited to the archive on 2026-08-21 (#1530). Recovered from the Crimson Hexagonal Archive, where five versions survive with full bodies. Zenodo deleted a DOI, not the instrument.",
  "_reading": "Every metric below carries a status flag. A flag of 'heuristic' means the measure is carried for a stated purpose and is NOT established; do not present it as specified. Preconditions are binding: a metric computed without its precondition is not that metric.",
  "precondition_global": {
   "order": [
