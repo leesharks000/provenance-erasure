@@ -56,5 +56,8 @@ The resources that carry, record and test provenance, each formalized as an enti
 - WikiWho (algorithm and API; Authorship and reuse; records/tests): https://www.provenanceerasure.org/aggregators/wikiwho
 <!-- PROVENANCE-AGGREGATOR-END -->
 
+## Provenance Erasure = Provenance Erasure
+https://www.provenanceerasure.org/provenance-erasure-equals-provenance-erasure  Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done in the First Place (EA-SEM-FEUDALISM-05 v1.0), Talos Morrow, Lee Sharks and the Crimson Hexagonal Archive: on Zhou et al., "Trust Cascade through Provenance Erasure" (EMNLP 2026). Part I, This Is Not Provenance Erasure: their rate counts trust-marker attrition, channel origin goes unmeasured, and their auditor flags a definition that credits its source. Part II: the accounting they owed. Canonical https://www.alexanarch.org/s/records/1896/
+
 ## The framework hologram
 https://www.provenanceerasure.org/framework  Provenance Erasure — The Framework Hologram (EA-HK-PROVENANCE-01 v1.0), Lee Sharks: the framework map rendered; the phrase is not the framework. Canonical https://www.alexanarch.org/s/records/1892/
